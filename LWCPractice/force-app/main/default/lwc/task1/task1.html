@@ -1,0 +1,31 @@
+<template>
+    <lightning-card>
+        <div class = "slds-p-around_medium">
+            <lightning-input 
+              type="text"
+              label="Enter Your Name"
+              onchange={handleInputChange}
+              value={name}
+            ></lightning-input>
+            <lightning-button 
+              variant="base"
+              label="Submit" 
+              onclick={handleClick} 
+            ></lightning-button>
+        </div>
+        <!-- <p style="color: black; text-align:center" >
+            Display Name : {showName}
+        </p> -->
+        <div class="box_container">
+            <template for:each={nameList} for:item="item">
+                <!-- <div key = {item} class="box">{item} -->
+                <div key = {item.id} class="box">
+                    <span class="deleteBtn"
+                    onclick={deleteName} data-id={item.id}>❌
+                   </span>
+                   {item.value}
+                </div>
+             </template>
+        </div>
+    </lightning-card>
+</template>

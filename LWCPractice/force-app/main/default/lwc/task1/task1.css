@@ -1,0 +1,30 @@
+box_container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+.box{
+    background-color: whitesmoke;
+    color: rgb(173, 35, 35);
+
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+    width: auto;
+    height: auto;
+    white-space: nowrap;
+}
+.deleteBtn {
+    position: absolute;
+    top: 2px;
+    right: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
